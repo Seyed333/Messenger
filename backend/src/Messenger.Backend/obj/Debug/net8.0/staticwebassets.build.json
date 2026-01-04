@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "tbRdCY0qgSJlLz0vvC793Gsy6g3rMilbTNPzWnkrbUI=",
+  "Source": "Messenger.Backend",
+  "BasePath": "_content/Messenger.Backend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

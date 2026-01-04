@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100;
+}
+
+@layer components {
+  .surface {
+    @apply bg-white dark:bg-slate-800
+           border border-slate-200 dark:border-slate-700
+           transition-colors;
+  }
+
+  .text-primary {
+    @apply text-slate-900 dark:text-slate-100;
+  }
+
+  .text-secondary {
+    @apply text-slate-500 dark:text-slate-400;
+  }
+}
